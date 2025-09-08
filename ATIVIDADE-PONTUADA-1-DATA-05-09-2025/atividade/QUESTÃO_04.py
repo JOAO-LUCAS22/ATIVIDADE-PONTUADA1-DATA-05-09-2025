@@ -27,7 +27,7 @@ if k > 5:
     else:
         print(f"Você comprou {mor} kg de morangos e {ma} kg de maçãs o valor é de {T:.2f} R$")
     print("")
-    if T>15.00:    
+    if T > 15.00 or k > 10:    
         T2 = T - (T*0.1)
         print(f"O total a pagar é: {T2:.2f} R$")
     else:
@@ -41,4 +41,4 @@ else:
     else:
         print(f"Você comprou {mor} kg de morangos e {ma} kg de maçãs o valor é de {T3:.2f} R$")
     print("")
-    print(f"O valor a pagar é de {T3:.2f} R$")
+    print("O valor a pagar é de {T3:.2f} R$")
